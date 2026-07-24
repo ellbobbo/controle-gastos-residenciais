@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Visual Studio e VS Code
+.vs/
+.vscode/
+
+# .NET
+**/bin/
+**/obj/
+
+# Banco SQLite local
+*.db
+*.db-shm
+*.db-wal
+
+# Node e Vite
+**/node_modules/
+**/dist/
+
+# Variáveis de ambiente
+.env
+.env.*
