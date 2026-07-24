@@ -1,0 +1,237 @@
+#root {
+  width: 100%;
+}
+
+.container {
+  width: min(900px, 92%);
+  margin: 40px auto;
+}
+
+.cabecalho {
+  margin-bottom: 28px;
+}
+
+.cabecalho h1 {
+  margin-bottom: 8px;
+}
+
+.cabecalho p {
+  margin: 0;
+  color: #667085;
+}
+
+.card {
+  margin-bottom: 24px;
+  padding: 24px;
+  border: 1px solid #dce1e8;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 180px auto;
+  gap: 16px;
+  align-items: end;
+}
+
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.formulario input {
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #c9d0da;
+  border-radius: 6px;
+}
+
+.formulario button {
+  min-height: 42px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: #243b67;
+  color: #ffffff;
+}
+
+.mensagem {
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+.erro {
+  color: #9f1239;
+  background: #fff1f2;
+}
+
+.sucesso {
+  color: #166534;
+  background: #f0fdf4;
+}
+
+.titulo-lista {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.titulo-lista span {
+  color: #667085;
+}
+
+.lista-pessoas {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-pessoas li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.lista-pessoas li:last-child {
+  border-bottom: 0;
+}
+
+.lista-pessoas li div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lista-pessoas li span {
+  color: #667085;
+}
+
+.botao-excluir {
+  padding: 8px 14px;
+  border: 1px solid #dc2626;
+  border-radius: 6px;
+  color: #b91c1c;
+  background: #ffffff;
+}
+
+@media (max-width: 700px) {
+  .formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-lista {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+.formulario select {
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #c9d0da;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.transacao-formulario {
+  grid-template-columns:
+    minmax(180px, 2fr)
+    minmax(120px, 1fr)
+    minmax(130px, 1fr)
+    minmax(180px, 1.5fr)
+    auto;
+}
+
+.aviso-campo {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: #854d0e;
+  background: #fefce8;
+}
+
+.titulo-transacoes {
+  margin-top: 28px;
+}
+
+.lista-transacoes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-transacoes li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.lista-transacoes li:last-child {
+  border-bottom: 0;
+}
+
+.dados-transacao,
+.resumo-transacao {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dados-transacao span {
+  color: #667085;
+}
+
+.resumo-transacao {
+  align-items: flex-end;
+}
+
+.tipo-receita {
+  color: #166534;
+}
+
+.tipo-despesa {
+  color: #b91c1c;
+}
+
+@media (max-width: 1000px) {
+  .transacao-formulario {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .transacao-formulario button {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .transacao-formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .transacao-formulario button {
+    grid-column: auto;
+  }
+
+  .lista-transacoes li {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .resumo-transacao {
+    align-items: flex-start;
+  }
+}
+  
+}
